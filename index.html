@@ -3,10 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Uttarakhand Taxi Services</title>
+    <title>Uttarakhand Travel Services</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="responsive.css">
+    <style>
+        /* Hero section with full image display */
+        .hero-full-image {
+            height: 100vh;
+            background-image: url('taxi.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 70px;
+            position: relative;
+        }
+        
+        .hero-full-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.3);
+            z-index: 1;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 0 20px;
+        }
+        
+        .hero-content h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        @media (max-width: 768px) {
+            .hero-content h2 {
+                font-size: 2rem;
+            }
+            
+            .hero-content p {
+                font-size: 1rem;
+            }
+        }
+    </style>
 </head>
 <body>
     <!-- Header -->
@@ -14,7 +69,7 @@
         <div class="container header-content">
             <div class="logo">
                 <i class="fas fa-taxi"></i>
-                <h1>Uttarakhand Taxi Services</h1>
+                <h1>Uttarakhand Travel Services</h1>
             </div>
             <nav>
                 <ul>
@@ -29,122 +84,94 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('taxi.jpg');">
-        <div class="container">
-            <h2>Explore Uttarakhand's Beauty with Comfort</h2>
-            <p>Reliable taxi services for all your travel needs across the Devbhoomi. From pilgrimages to adventure trips, we've got you covered.</p>
-            <a href="booking.html" class="cta-button">Book Your Ride</a>
+    <!-- Hero Section with Full Image -->
+    <section class="hero-full-image">
+        <div class="hero-content">
+            <h2>Explore Uttarakhand's Beautiful Destinations</h2>
+            <p>Discover the natural beauty and spiritual sites of Devbhoomi with our reliable travel services</p>
+            <a href="booking.html" class="cta-button">Book Your Journey</a>
         </div>
     </section>
 
-    <!-- Services Preview Section -->
-    <section id="services-preview">
+    <!-- Main Business Section -->
+    <section id="main-business">
         <div class="container">
             <div class="section-title">
-                <h2>Our Services</h2>
-                <p>We offer a wide range of transportation services to make your Uttarakhand journey comfortable and memorable</p>
+                <h2>Your Trusted Travel Partner in Uttarakhand</h2>
+                <p>Experience comfortable and reliable transportation services across the Devbhoomi</p>
             </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-img" style="background-image: url('bike (1).jpg');"></div>
-                    <div class="service-content">
-                        <h3>City Rides</h3>
-                        <p>Quick and efficient transportation within cities like Dehradun, Haridwar, and Nainital.</p>
-                        <a href="services.html#city-rides" class="cta-button" style="padding: 8px 15px; font-size: 0.9rem;">Learn More</a>
-                    </div>
+            
+            <div class="business-features">
+                <div class="feature">
+                    <i class="fas fa-car"></i>
+                    <h3>Wide Range of Vehicles</h3>
+                    <p>From economy cars to luxury SUVs, we have the perfect vehicle for your journey</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-img" style="background-image: url('bike (2).jpg');"></div>
-                    <div class="service-content">
-                        <h3>Inter-City Travel</h3>
-                        <p>Comfortable travel between major cities and towns across Uttarakhand.</p>
-                        <a href="services.html#inter-city" class="cta-button" style="padding: 8px 15px; font-size: 0.9rem;">Learn More</a>
-                    </div>
+                
+                <div class="feature">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Statewide Coverage</h3>
+                    <p>Services available across all major destinations in Uttarakhand</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-img" style="background-image: url('bike (3).jpg');"></div>
-                    <div class="service-content">
-                        <h3>Pilgrimage Tours</h3>
-                        <p>Special services for Char Dham Yatra and other spiritual journeys.</p>
-                        <a href="services.html#pilgrimage" class="cta-button" style="padding: 8px 15px; font-size: 0.9rem;">Learn More</a>
-                    </div>
+                
+                <div class="feature">
+                    <i class="fas fa-rupee-sign"></i>
+                    <h3>Competitive Pricing</h3>
+                    <p>Transparent pricing with no hidden charges</p>
+                </div>
+                
+                <div class="feature">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer support for all your travel needs</p>
                 </div>
             </div>
-            <div style="text-align: center; margin-top: 30px;">
-                <a href="services.html" class="cta-button">View All Services</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Vehicles Preview Section -->
-    <section id="vehicles-preview" style="background-color: #eef5f3;">
-        <div class="container">
-            <div class="section-title">
-                <h2>Our Fleet</h2>
-                <p>Choose from our well-maintained vehicles for all your travel needs</p>
-            </div>
-            <div class="vehicles-grid">
-                <div class="vehicle-card">
-                    <div class="vehicle-img" style="background-image: url('bike (4).jpg');"></div>
-                    <div class="vehicle-content">
-                        <h3>Hatchback</h3>
-                        <p>Compact cars for city rides and small groups</p>
-                        <p class="price">₹12/km</p>
-                    </div>
-                </div>
-                <div class="vehicle-card">
-                    <div class="vehicle-img" style="background-image: url('bike (5).jpg');"></div>
-                    <div class="vehicle-content">
-                        <h3>Sedan</h3>
-                        <p>Comfortable cars for longer journeys</p>
-                        <p class="price">₹15/km</p>
-                    </div>
-                </div>
-                <div class="vehicle-card">
-                    <div class="vehicle-img" style="background-image: url('bike (6).jpg');"></div>
-                    <div class="vehicle-content">
-                        <h3>SUV</h3>
-                        <p>For mountainous terrain and larger groups</p>
-                        <p class="price">₹18/km</p>
-                    </div>
-                </div>
+            
+            <div class="cta-container">
+                <a href="services.html" class="cta-button">Explore Our Services</a>
+                <a href="destinations.html" class="cta-button secondary">Discover Destinations</a>
             </div>
         </div>
     </section>
 
-    <!-- Destinations Preview Section -->
-    <section id="destinations-preview">
+    <!-- Testimonials Section -->
+    <section id="testimonials" style="background-color: #f8f9fa;">
         <div class="container">
             <div class="section-title">
-                <h2>Popular Destinations</h2>
-                <p>Explore the beautiful landscapes and spiritual sites of Uttarakhand with our reliable services</p>
+                <h2>What Our Customers Say</h2>
+                <p>Hear from travelers who have experienced our services</p>
             </div>
-            <div class="destinations-grid">
-                <div class="destination-card">
-                    <img src="location (9).jpg" alt="Char Dham" class="destination-img">
-                    <div class="destination-overlay">
-                        <h3>Char Dham</h3>
-                        <p>Yamunotri, Gangotri, Kedarnath, Badrinath</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Excellent service! The driver was punctual and the vehicle was very comfortable for our Char Dham Yatra."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Rajesh Kumar</h4>
+                        <p>Delhi</p>
                     </div>
                 </div>
-                <div class="destination-card">
-                    <img src="location (10).jpg" alt="Nainital" class="destination-img">
-                    <div class="destination-overlay">
-                        <h3>Nainital</h3>
-                        <p>The lake district of India</p>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"We booked a taxi for our family trip to Nainital and were very impressed with the professional service."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Priya Sharma</h4>
+                        <p>Mumbai</p>
                     </div>
                 </div>
-                <div class="destination-card">
-                    <img src="location (11).jpg" alt="Mussoorie" class="destination-img">
-                    <div class="destination-overlay">
-                        <h3>Mussoorie</h3>
-                        <p>Queen of the Hills</p>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"The best taxi service in Uttarakhand! Used them for airport transfer and local sightseeing. Highly recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Anil Patel</h4>
+                        <p>Ahmedabad</p>
                     </div>
                 </div>
-            </div>
-            <div style="text-align: center; margin-top: 30px;">
-                <a href="destinations.html" class="cta-button">Explore All Destinations</a>
             </div>
         </div>
     </section>
@@ -154,7 +181,7 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-column">
-                    <h3>Uttarakhand Taxi Services</h3>
+                    <h3>Uttarakhand Travel Services</h3>
                     <p>Your reliable travel partner in the Devbhoomi. We provide safe, comfortable, and affordable transportation services across Uttarakhand.</p>
                     <div class="social-icons">
                         <a href="#"><i class="fab fa-facebook-f"></i></a>
@@ -175,14 +202,14 @@
                 <div class="footer-column">
                     <h3>Contact Us</h3>
                     <ul>
-                        <li><i class="fas fa-map-marker-alt"></i> 123 Taxi Stand, Dehradun, Uttarakhand</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Travel Stand, Dehradun, Uttarakhand</li>
                         <li><i class="fas fa-phone"></i> +91 9876543210</li>
-                        <li><i class="fas fa-envelope"></i> info@uttarakhandtaxis.com</li>
+                        <li><i class="fas fa-envelope"></i> info@uttarakhandtravel.com</li>
                     </ul>
                 </div>
             </div>
             <div class="copyright">
-                <p>&copy; 2023 Uttarakhand Taxi Services. All rights reserved.</p>
+                <p>&copy; 2023 Uttarakhand Travel Services. All rights reserved.</p>
             </div>
         </div>
     </footer>
